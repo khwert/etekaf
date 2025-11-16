@@ -1,0 +1,116 @@
+# ---------------------------
+# Flutter & Dart
+# ---------------------------
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+pubspec.lock
+
+
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+Thumbs.db
+.metadata
+
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/docs/deployment/android#reference-the-keystore-from-the-app
+key.properties
+**/*.keystore
+**/*.jks
+
+# Pub cache (Don't upload user-specific cache)
+.pub-cache/
+.pub/
+
+# Build
+build/
+
+# ---------------------------
+# Sensitive files (IMPORTANT)
+# ---------------------------
+# API Keys / Env files
+*.env
+
+# Firebase
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Keystore (VERY IMPORTANT)
+android/app/*.keystore
+android/app/key.properties
+android/app/upload-keystore.jks
+# ---------------------------
+# Generated symbolication files
+# ---------------------------
+app.*.symbols
+app.*.map.json
+
+# ---------------------------
+# IDEs
+# ---------------------------
+
+# IntelliJ / Android Studio
+*.lnk
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Misc
+*.log
+*.class
+*.pyc
+*.swp
+.DS_Store
+history/
+.svn/
+
+# ---------------------------
+# Android
+# ---------------------------
+/android/.gradle/
+/android/local.properties
+/android/captures/
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ---------------------------
+# iOS / macOS
+# ---------------------------
+ios/Pods/
+ios/.symlinks/
+ios/.generated/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+Runner/GeneratedPluginRegistrant.*
+
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# ---------------------------
+# Web
+# ---------------------------
+web/.dart_tool/
+
+# ---------------------------
+# Windows / Linux Desktop
+# ---------------------------
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# ---------------------------
+# Documentation build
+# ---------------------------
+**/doc/api/
