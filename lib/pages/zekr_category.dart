@@ -62,6 +62,8 @@ class ZekrCategory extends StatelessWidget {
                       color: AppColors.accentColor(context),
                     ),
                     onTap: () {
+                      print('الرابط المستخدم: "${dhikr.textUrl}"');
+                      print('طول الرابط: ${dhikr.textUrl.length}');
                       Navigator.push(
                         context,
                         MaterialPageRoute(

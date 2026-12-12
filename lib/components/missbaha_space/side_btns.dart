@@ -72,7 +72,7 @@ class _SideBtnsState extends State<SideBtns> {
                         padding: const EdgeInsets.all(10),
                         child: Text(
                           "تمت إضافة الذكر إلى القائمة",
-                          style: quoteStyle(15, AppColors.textColor(context)),
+                          style: txtStyle(15, AppColors.textColor(context)),
                           textAlign: TextAlign.center,
                         ),
                       ),

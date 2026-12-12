@@ -125,7 +125,7 @@ class _DhikrDetailsScreenState extends State<DhikrDetailsScreen> {
                       padding: const EdgeInsets.all(16),
                       child: Text(
                         section.text,
-                        style: quoteStyle(
+                        style: txtStyle(
                           22,
                           AppColors.textColor(context),
                           FontWeight.normal,
@@ -328,7 +328,7 @@ class _DhikrDetailsScreenState extends State<DhikrDetailsScreen> {
             Text(
               message,
               textAlign: TextAlign.center,
-              style: quoteStyle(
+              style: txtStyle(
                 18,
                 AppColors.textColor(context).withValues(alpha: 0.8),
                 FontWeight.normal,
@@ -346,7 +346,7 @@ class _DhikrDetailsScreenState extends State<DhikrDetailsScreen> {
               label: Text(
                 'إعادة المحاولة',
                 textAlign: TextAlign.center,
-                style: quoteStyle(
+                style: txtStyle(
                   18,
                   AppColors.textColor(context).withValues(alpha: 0.8),
                   FontWeight.normal,

@@ -14,7 +14,7 @@ TextStyle titleStyle(double size, [Color? color, FontWeight? fontWeight]) {
   );
 }
 
-TextStyle quoteStyle(double size,
+TextStyle txtStyle(double size,
     [Color? color, FontWeight? fontWeight, double height = 1.0]) {
   return GoogleFonts.amiri(
     fontSize: size,

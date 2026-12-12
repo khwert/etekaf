@@ -52,7 +52,7 @@ class _DialogAddState extends State<DialogAdd> {
           Text(
             "إضافة ذكر",
             textAlign: TextAlign.center,
-            style: quoteStyle(26, AppColors.textColor(context)),
+            style: txtStyle(26, AppColors.textColor(context)),
           ),
           const SizedBox(height: 20),
           TextField(
@@ -61,7 +61,7 @@ class _DialogAddState extends State<DialogAdd> {
             onChanged: (_) => setState(() {}),
             textAlign: TextAlign.right,
             textDirection: TextDirection.rtl,
-            style: quoteStyle(22, AppColors.textColor(context)),
+            style: txtStyle(22, AppColors.textColor(context)),
             maxLines: 3,
             minLines: 1,
             maxLength: 100,
@@ -70,7 +70,7 @@ class _DialogAddState extends State<DialogAdd> {
             onSubmitted: (_) => _addDhikr(),
             decoration: InputDecoration(
               hintText: 'اسم الذكر (مثل: استغفر الله)',
-              hintStyle: quoteStyle(
+              hintStyle: txtStyle(
                   20, AppColors.textColor(context).withValues(alpha: 0.6)),
               contentPadding:
                   const EdgeInsets.symmetric(vertical: 16, horizontal: 16),
@@ -116,7 +116,7 @@ class _DialogAddState extends State<DialogAdd> {
               ),
               child: Text(
                 'إضافة',
-                style: quoteStyle(20, AppColors.backColor(context)),
+                style: txtStyle(20, AppColors.backColor(context)),
               ),
             ),
           ),

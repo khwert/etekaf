@@ -68,7 +68,7 @@ class _AppBodyState extends State<AppBody> {
           child: Text(
             useProvider ? widget.dhikrName : "",
             textAlign: TextAlign.center,
-            style: quoteStyle(25, AppColors.textColor(context)),
+            style: txtStyle(25, AppColors.textColor(context)),
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
           ),

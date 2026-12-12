@@ -69,7 +69,7 @@ class SavedZekr extends StatelessWidget {
                       ),
                       Text(
                         "لم يتم إضافة أي ذكر بعد!",
-                        style: quoteStyle(30, AppColors.textColor(context)),
+                        style: txtStyle(30, AppColors.textColor(context)),
                       ),
                     ],
                   ),
@@ -88,7 +88,7 @@ class SavedZekr extends StatelessWidget {
                     },
                     title: Text(
                       entry.key,
-                      style: quoteStyle(20, AppColors.textColor(context)),
+                      style: txtStyle(20, AppColors.textColor(context)),
                     ),
                     subtitle: Text(
                       'العدد:  ${entry.value}',
